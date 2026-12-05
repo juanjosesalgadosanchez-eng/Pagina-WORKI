@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Worki — Trabaja, aprende y construye tu futuro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- 1. ENCABEZADO -->
+  <header>
+    <a href="#" class="Logo_Worki">
+      <img src="imgenes.318/worki.jpg.png" alt="" />
+    </a>
+
+    <nav class="Navegacion_superior">
+      <a href="#" class="activo">Inicio</a>
+      <a href="#empleos">Buscar empleos</a>
+      <a href="#empresas">Empresas</a>
+      <a href="#sobre">Sobre Worki</a>
+    </nav>
+
+    <div class="Botones_header">
+      <button type="button">Iniciar sesión</button>
+      <button type="button">Registrarse</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO -->
+    <section class="Hero_seccion">
+      <div class="Hero_izquierda">
+        <div class="Viñeta2">
+          <img src="imgenes.318/Destello amarillo brillante.png" alt="">
+        </div>
+        <h1 class="Texto_medio">
+          Trabaja, aprende<br />
+          y construye tu<br />
+          <span class="Futuro">futuro</span>
+        </h1>
+        <div class="Viñeta">⚡</div>
+        <p class="Segunda_frase">
+          Encuentra oportunidades laborales, mientras sigues estudiando.
+        </p>
+
+        <form class="Barra_de_busqueda" action="#buscar">
+          <div class="Campo_de_busqueda">
+            <span>🔍</span>
+            <input type="text" placeholder="¿Qué trabajo buscas?" aria-label="¿Qué trabajo buscas?" />
+          </div>
+          <div class="separador-busqueda"></div>
+          <div class="Campo_de_busqueda">
+            <span>📍</span>
+            <input type="text" placeholder="¿En qué ciudad?" aria-label="¿En qué ciudad?" />
+          </div>
+          <button type="submit">Buscar &rsaquo;</button>
+        </form>
+      </div>
+
+      <div class="Hero_derecha">
+        <div class="Fondo_hero"></div>
+        <img src="imgenes.318/worki_transparente.png" alt="img" />
+        <div class="busca-empleo">
+    <h2>¿Buscas empleo?</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CARACTERÍSTICAS -->
+    <section class="Contenedor_de_caracteristicas">
+      <div class="Caracteristicas">
+        <span class="icono_caracteristica">💼</span>
+        <span class="Texto_de_caracteristicas">Oportunidades para todos</span>
+      </div>
+      <div class="separador-vertical"></div>
+      <div class="Caracteristicas">
+        <span class="icono_caracteristica">⚡</span>
+        <span class="Texto_de_caracteristicas">Postulaciones rápidas</span>
+      </div>
+      <div class="separador-vertical"></div>
+      <div class="Caracteristicas">
+        <span class="icono_caracteristica">🛡️</span>
+        <span class="Texto_de_caracteristicas">Empresas confiables</span>
+      </div>
+    </section>
+
+    <!-- 4. EMPLEO IDEAL -->
+    <section id="empleos" class="Empleo_ideal">
+      <div class="Empleo_texto">
+        <span class="rayos_decorativos">✨</span>
+        <h2>
+          Encuentra el<br />
+          <span class="subrayado_amarillo">empleo ideal</span>
+        </h2>
+        <p>
+          Explora miles de ofertas laborales de empresas formales e informales,
+          y da el primer paso hacia tus metas.
+        </p>
+        <a href="#ofertas" class="Btn_ver_empleos">Ver empleos &rsaquo;</a>
+      </div>
+
+      <div class="Categorias_grid">
+        <a href="#" class="Tarjeta_categoria">
+          <span class="Icono_categoria">💻</span>
+          <div class="Info_categoria">
+            <strong>Trabajo remoto</strong>
+            <small>+1.200 ofertas</small>
+          </div>
+          <span class="Flecha_categoria">&rsaquo;</span>
+        </a>
+
+        <a href="#" class="Tarjeta_categoria">
+          <span class="Icono_categoria">🏪</span>
+          <div class="Info_categoria">
+            <strong>Medio tiempo</strong>
+            <small>+800 ofertas</small>
+          </div>
+          <span class="Flecha_categoria">&rsaquo;</span>
+        </a>
+
+        <a href="#" class="Tarjeta_categoria">
+          <span class="Icono_categoria">🪖</span>
+          <div class="Info_categoria">
+            <strong>Trabajo presencial</strong>
+            <small>+2.500 ofertas</small>
+          </div>
+          <span class="Flecha_categoria">&rsaquo;</span>
+        </a>
+
+        <a href="#" class="Tarjeta_categoria">
+          <span class="Icono_categoria">📣</span>
+          <div class="Info_categoria">
+            <strong>Y mucho más...</strong>
+            <small>Explora todo</small>
+          </div>
+          <span class="Flecha_categoria">&rsaquo;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 5. BANNER EMPRESAS -->
+    <section id="empresas" class="Banner_empresas_wrap">
+      <div class="Banner_empresas">
+        <div class="Banner_contenido">
+          <h2>¿Eres una empresa?</h2>
+          <p>Publica tus ofertas de empleo y encuentra talento joven y comprometido.</p>
+        </div>
+        <a href="#publicar" class="Btn_publicar">Publicar empleo &rsaquo;</a>
+      </div>
+    </section>
+
+    <!-- 6. COMUNIDAD / TESTIMONIOS -->
+    <section class="Comunidad_seccion">
+      <h2>Lo que nuestra <span class="subrayado_amarillo">comunidad</span> dice</h2>
+
+      <div class="Testimonio_carrusel">
+        <button type="button" class="Flecha_carrusel" aria-label="Anterior">&lsaquo;</button>
+
+        <article class="Tarjeta_testimonio">
+          <img src="imgenes.318/Captura de pantalla 2026-11-07 163626.png" alt="Juan Pérez" class="Avatar_testimonio" />
+          <div class="Texto_testimonio">
+            <p>“Worki me ayudó a encontrar mi primer trabajo mientras estudio. ¡Súper fácil y rápido!”</p>
+            <span>Juan Pérez &middot; Estudiante</span>
+          </div>
+          <span class="Marca_testimonio">&rsaquo;</span>
+        </article>
+
+        <button type="button" class="Flecha_carrusel" aria-label="Siguiente">&rsaquo;</button>
+      </div>
+
+      <div class="Indicadores_carrusel">
+        <span class="Punto activo"></span>
+        <span class="Punto"></span>
+        <span class="Punto"></span>
+        <span class="Punto"></span>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="Pie_pagina">
+    <div class="Footer_contenido">
+      <div class="Footer_marca">
+        <img src="imgenes.318/worki.jpg.png" alt="Worki" />
+        <p>Trabaja. Aprende. Crece.</p>
+      </div>
+
+      <nav class="Footer_enlaces">
+        <a href="#">Inicio</a>
+        <a href="#empleos">Buscar empleos</a>
+        <a href="#empresas">Empresas</a>
+        <a href="#sobre">Sobre Worki</a>
+      </nav>
+
+      <div class="Footer_redes">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="TikTok">TT</a>
+        <a href="#" aria-label="LinkedIn">IN</a>
+        <a href="#" aria-label="YouTube">YT</a>
+      </div>
+    </div>
+    <div class="Borde_inferior_color"></div>
+  </footer>
+ <script src="script.js"></script>
+</body>
+</html>

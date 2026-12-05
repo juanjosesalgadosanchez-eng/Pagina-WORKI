@@ -1,0 +1,739 @@
+/* ==========================================
+   1. VARIABLES Y ESTILOS GLOBALES
+   ========================================== */
+:root {
+    --azul: #1560ff;
+    --azul-oscuro: #0e45c7;
+    --azul-suave: #eef4ff;
+    --marino: #0f1d40;
+    --gris: #475569;
+    --suave-gris: #64748b;
+    --amarillo: #ffb800;
+    --blanco: #ffffff;
+    --borde: #e4ecfa;
+    --sombra: 0 12px 30px rgba(15, 29, 64, 0.07);
+    --sombra-hover: 0 18px 38px rgba(21, 96, 255, 0.15);
+    --pill: 999px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", system-ui, -apple-system, sans-serif;
+    color: var(--marino);
+    background:
+        radial-gradient(circle at 86% 10%, rgba(21, 96, 255, 0.08) 0%, transparent 36%),
+        radial-gradient(circle at 12% 48%, rgba(255, 184, 0, 0.07) 0%, transparent 32%),
+        linear-gradient(180deg, #f5f9ff 0%, #ffffff 32%, #f8fbff 100%);
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ==========================================
+   2. HEADER Y NAVEGACION
+   ========================================== */
+header {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: transparent;
+}
+
+.Logo_Worki img {
+    width: 165px;
+    height: auto;
+    transition: transform 0.2s ease;
+}
+
+.Logo_Worki:hover img {
+    transform: scale(1.02);
+}
+
+.Navegacion_superior {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin: 0;
+    text-decoration: none;
+}
+
+.Navegacion_superior a,
+.Navegacion_superior a:visited {
+    position: relative;
+    text-decoration: none;
+    color: var(--marino);
+    font-weight: 600;
+    font-size: 15px;
+    padding-bottom: 5px;
+    transition: color 0.2s ease;
+}
+
+.Navegacion_superior a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2.5px;
+    border-radius: 99px;
+    background: var(--azul);
+    transition: width 0.25s ease;
+}
+
+.Navegacion_superior a:hover,
+.Navegacion_superior a.activo {
+    color: var(--azul);
+}
+
+.Navegacion_superior a:hover::after,
+.Navegacion_superior a.activo::after {
+    width: 100%;
+}
+
+/* Botones del header */
+header button,
+.btn,
+button {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: var(--pill);
+    border: 1.5px solid var(--azul);
+    padding: 10px 35px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: left;
+    justify-content: right;
+    gap: 8px;
+    transition: transform 0.18s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+header button:hover,
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+header button:nth-of-type(1),
+.btn-outline {
+    background: var(--blanco);
+    color: var(--azul);
+}
+
+header button:nth-of-type(1):hover,
+.btn-outline:hover {
+    background: var(--azul-suave);
+}
+
+header button:nth-of-type(2),
+.btn-primary {
+    background: linear-gradient(135deg, var(--azul), var(--azul-oscuro));
+    color: var(--blanco);
+    box-shadow: 0 8px 20px rgba(21, 96, 255, 0.24);
+}
+
+/* ==========================================
+   3. HERO / TEXTO CENTRAL
+   ========================================== */
+.Hero_seccion,
+.hero {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 24px 24px 48px;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.Viñeta2 {
+    font-size: 22px;
+    margin: 0 0 -10px 72%;
+    user-select: none;
+}
+
+.Texto_medio {
+    font-weight: 800;
+    font-size: clamp(2.3rem, 4.4vw, 3.7rem);
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+    color: var(--marino);
+    margin: 0;
+}
+
+.Futuro {
+    position: relative;
+    font-weight: 800;
+    font-size: clamp(3.2rem, 6.4vw, 5.3rem);
+    line-height: 1;
+    color: var(--azul);
+    display: inline-block;
+    padding-bottom: 10px;
+    margin-top: 4px;
+}
+
+.Futuro::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 10px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 14' fill='none'%3E%3Cpath d='M3 10C70 2 150 2 217 10' stroke='%23FFB800' stroke-width='5.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
+}
+
+.Viñeta2 {
+width: 100px;
+    height: 66px;
+margin-left: 405px;     
+}
+
+.Segunda_frase {
+    font-weight: 400;
+    font-size: 1.12rem;
+    color: var(--gris);
+    max-width: 450px;
+    margin: 0 0 24px;
+}
+
+/* ==========================================
+   4. BARRA DE BÚSQUEDA
+   ========================================== */
+.Barra_de_busqueda {
+    display: flex;
+    align-items: center;
+    background: var(--blanco);
+    border: 1.5px solid var(--borde);
+    border-radius: var(--pill);
+    padding: 8px 8px 8px 22px;
+    box-shadow: var(--sombra);
+    max-width: 630px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.Barra_de_busqueda:focus-within {
+    border-color: var(--azul);
+    box-shadow: var(--sombra-hover);
+}
+
+.Campo_de_busqueda {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+}
+
+.Campo_de_busqueda + .Campo_de_busqueda {
+    border-left: 1px solid #e2e8f0;
+    padding-left: 16px;
+    margin-left: 12px;
+}
+
+.Barra_de_busqueda input[type="text"] {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    color: var(--marino);
+}
+
+.Barra_de_busqueda input::placeholder {
+    color: var(--suave-gris);
+}
+
+.Barra_de_busqueda button {
+    background: linear-gradient(135deg, var(--azul), var(--azul-oscuro));
+    color: var(--blanco);
+    border: none;
+    padding: 13px 28px;
+    border-radius: var(--pill);
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    flex-shrink: 0;
+    box-shadow: 0 6px 16px rgba(21, 96, 255, 0.25);
+}
+
+/* ==========================================
+   5. CARACTERÍSTICAS (3 COLUMNAS)
+   ========================================== */
+.Contenedor_de_caracteristicas {
+    max-width: 1120px;
+    margin: 12px auto 60px;
+    padding: 18px 24px;
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 20px;
+    box-shadow: var(--sombra);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Caracteristicas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex: 1;
+    padding: 6px 14px;
+}
+
+.icono_caracteristica {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: var(--azul-suave);
+    color: var(--azul);
+    font-size: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.Texto_de_caracteristicas {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--marino);
+}
+
+.separador-vertical {
+    width: 1px;
+    height: 36px;
+    background: #e2e8f0;
+}
+
+/* ==========================================
+   6. EMPLEO IDEAL, BANNER, TESTIMONIOS Y FOOTER
+   ========================================== */
+.Empleo_ideal,
+.categories-section {
+    max-width: 1140px;
+    margin: 0 auto 68px;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 0.88fr 1.12fr;
+    align-items: center;
+    gap: 44px;
+}
+
+.Categorias_grid,
+.cards-2x2 {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 16px;
+}
+
+.Categorias_grid::before,
+.cards-2x2::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--azul-suave);
+    border-radius: 36% 64% 56% 44% / 44% 40% 60% 56%;
+    z-index: 0;
+}
+
+.Tarjeta_categoria,
+.cat-card {
+    position: relative;
+    z-index: 1;
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 18px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: var(--marino);
+    box-shadow: var(--sombra);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.Tarjeta_categoria:hover,
+.cat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-hover);
+}
+
+.Banner_empresas,
+.cta-banner {
+    max-width: 1140px;
+    margin: 0 auto 68px;
+    padding: 36px 44px;
+    border-radius: 26px;
+    background: linear-gradient(100deg, #1152eb 0%, #2472ff 65%, #4892ff 100%);
+    color: var(--blanco);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    box-shadow: 0 18px 40px rgba(21, 96, 255, 0.24);
+}
+
+.Comunidad_seccion,
+.testimonials {
+    max-width: 960px;
+    margin: 0 auto 72px;
+    padding: 0 24px;
+    text-align: center;
+}
+
+.Tarjeta_testimonio,
+.testimonial-box {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 20px;
+    padding: 24px 30px;
+    box-shadow: var(--sombra);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+}
+
+footer,
+.Pie_pagina {
+    background: linear-gradient(180deg, #f2f6ff 0%, #e6f0ff 100%);
+    padding: 36px 24px;
+    border-top: 1px solid var(--borde);
+}
+
+/* ==========================================
+   7. RESPONSIVE
+   ========================================== */
+@media (max-width: 920px) {
+    .Hero_seccion,
+    .hero,
+    .Empleo_ideal,
+    .categories-section {
+        grid-template-columns: 1fr;
+    }
+
+    .Contenedor_de_caracteristicas {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .separador-vertical {
+        width: 55%;
+        height: 1px;
+    }
+
+    .Banner_empresas,
+    .cta-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 24px;
+    }
+}
+
+@media (max-width: 640px) {
+    .Navegacion_superior {
+        display: none;
+    }
+
+    .Categorias_grid,
+    .cards-2x2 {
+        grid-template-columns: 1fr;
+    }
+
+    .Barra_de_busqueda {
+        flex-direction: column;
+        border-radius: 22px;
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .Campo_de_busqueda + .Campo_de_busqueda {
+        border-left: none;
+        border-top: 1px solid #e2e8f0;
+        padding-left: 0;
+        padding-top: 10px;
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .Barra_de_busqueda button {
+        width: 100%;
+    }
+}
+/* ==========================================
+   FOOTER COMPLETO (LOGO, ENLACES, REDES Y ONDAS)
+   ========================================== */
+footer,
+.Pie_pagina {
+    position: relative;
+    background: linear-gradient(180deg, #f2f6ff 0%, #e5efff 100%);
+    padding-top: 36px;
+    overflow: hidden;
+    border-top: 1px solid #e4ecfa;
+}
+
+/* Contenedor en fila: izquierda logo, centro enlaces, derecha redes */
+footer > div:first-child,
+.Pie_pagina > div:first-child,
+.Footer_contenido {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 24px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+/* Tamaño controlado del logo dentro del footer */
+footer img,
+.Pie_pagina img,
+.Footer_marca img {
+    width: 145px;
+    max-width: 145px;
+    height: auto;
+    display: block;
+    margin-bottom: 6px;
+}
+
+footer p,
+.Pie_pagina p,
+.Footer_marca p {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #0f1d40;
+    margin: 0;
+}
+
+/* Enlaces centrales (Inicio, Buscar empleos, Empresas, Sobre Worki) */
+footer nav,
+.Pie_pagina nav,
+.Footer_enlaces {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+footer nav a,
+.Pie_pagina nav a,
+.Footer_enlaces a {
+    text-decoration: none;
+    color: #0f1d40;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+footer nav a:hover,
+.Pie_pagina nav a:hover,
+.Footer_enlaces a:hover {
+    color: #1560ff;
+}
+
+/* Botones circulares de redes sociales (IG, TT, IN, YT) */
+.Footer_redes,
+.social-row,
+footer > div:first-child > div:last-child {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.Footer_redes a,
+.social-row a {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #0f1d40;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.Footer_redes a:hover,
+.social-row a:hover {
+    background: #1560ff;
+    transform: translateY(-2px);
+}
+
+/* Franja curva azul y amarilla al fondo */
+.Borde_inferior_color,
+.footer-wave {
+    position: relative;
+    width: 100%;
+    height: 26px;
+    background: #1560ff;
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    overflow: hidden;
+}
+
+.Borde_inferior_color::after,
+.footer-wave::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 22%;
+    height: 100%;
+    background: #ffb800;
+    border-radius: 100% 0 0 0;
+}
+
+@media (max-width: 720px) {
+    footer > div:first-child,
+    .Pie_pagina > div:first-child,
+    .Footer_contenido {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* Contenedor: flecha izquierda - tarjeta - flecha derecha */
+.Testimonio_carrusel,
+.carousel-row {
+    display: flex;
+    flex-direction: row; /* Fuerza a que vayan en fila, nunca en columna */
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+/* Tarjeta del testimonio */
+.Tarjeta_testimonio,
+.testimonial-box {
+    flex: 1;
+    max-width: 620px;
+    min-width: 0; /* Evita que el texto empuje o rompa la fila */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 22px 28px;
+    box-shadow: 0 12px 30px rgba(15, 29, 64, 0.07);
+}
+
+/* Botones circulares de las flechas */
+.Flecha_carrusel,
+.circle-btn {
+    width: 42px;
+    height: 42px;
+    min-width: 42px; /* Evita que se vuelvan óvalos anchos */
+    min-height: 42px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid #dbe4f3;
+    background: #ffffff;
+    color: #0f1d40;
+    font-size: 20px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+/* Botón blanco "Publicar empleo" dentro del banner azul */
+.Banner_empresas a,
+.cta-banner a,
+.Btn_publicar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: #ffffff;
+    color: #1560ff;
+    text-decoration: none; /* Quita el subrayado */
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 14.5px;
+    padding: 13px 28px;
+    border-radius: 999px; /* Forma de pastilla */
+    box-shadow: 0 10px 24px rgba(10, 35, 110, 0.18);
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.Banner_empresas a:hover,
+.cta-banner a:hover,
+.Btn_publicar:hover {
+    background-color: #f4f8ff;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(10, 35, 110, 0.26);
+}
+
+/* Botón "Ver empleos" (borde azul, fondo blanco, píldora) */
+.Empleo_ideal a,
+.Empleo_texto a,
+.categories-copy a,
+.Btn_ver_empleos {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: #ffffff;
+    color: #1560ff;
+    border: 1.5px solid #2563eb;
+    border-radius: 999px;
+    padding: 11px 24px;
+    margin-top: 14px; /* Separa el botón del párrafo superior */
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none; /* Quita el subrayado */
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(21, 96, 255, 0.08);
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.Empleo_ideal a:hover,
+.Empleo_texto a:hover,
+.categories-copy a:hover,
+.Btn_ver_empleos:hover {
+    background-color: #1560ff;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(21, 96, 255, 0.2);
+}
+
+/* Estilos que usa el JavaScript */
+.Empleo_ideal a.seleccionada { background: var(--azul); color: var(--blanco); }
+.Mensaje_busqueda { margin-top: 12px; font-weight: 600; color: var(--azul); }
+.Mensaje_busqueda.error { color: #d62828; }
+  
